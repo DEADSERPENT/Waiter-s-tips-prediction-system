@@ -6,5 +6,5 @@ comment something concrete to point at. Safe to delete along with this branch.
 
 
 def add_tip_percentage(bill_total, tip_percentage=10):
-    tip = bill_total * tip_percentage
+    tip = bill_total * (tip_percentage / 100)
     return bill_total + tip
